@@ -115,6 +115,7 @@ This project relies on data from:
 - [Checkpoint TOR list](https://secureupdates.checkpoint.com/IP-list/TOR.txt)
 - [opendbl.net](https://www.opendbl.net/lists/bruteforce.list)
 - [turris.cz](https://www.turris.com/)
+- [Krawl](https://github.com/BlessedRebuS/Krawl)
 
 ---
 
