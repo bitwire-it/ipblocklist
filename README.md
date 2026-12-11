@@ -45,6 +45,18 @@ These are standard text files and can be used with most modern firewalls, ad-blo
 
 ---
 
+## Handling false positives
+
+The lists aggregate third-party intelligence, so a legitimate service can occasionally be included. If a site or device stops working:
+
+1. Confirm the affected destination IP and whether the traffic is expected.
+2. Add a local allow/permit rule for that IP or network **before** the block/drop rule. Exact rule precedence and allowlist support depend on your firewall; do not disable the entire blocklist for one address.
+3. Report the false positive through [GitHub issues](https://github.com/bitwire-it/ipblocklist/issues) with the IP address, timestamp, traffic direction, and the affected service. If you know which upstream feed supplied it, include that too.
+
+Use a local allowlist rather than editing `inbound.txt` or `outbound.txt` directly. Those files are regenerated every two hours, so local edits are overwritten. The project already maintains exclusions for major public DNS resolvers; additional provider-specific exclusions are evaluated separately.
+
+---
+
 ## Self-hosted runners
 
 The `update.yml` workflow takes a long time to complete. I run it on a self-hosted runner. If you fork this repo and want to use the same workflow, set up a self-hosted runner:
