@@ -1,10 +1,5 @@
 [
     {
-        "date": "2026-09-16T20:40:13",
-        "timestamp": 1789591213.0,
-        "total_ipv4_addresses_covered": 24277751
-    },
-    {
         "date": "2026-09-17T14:39:15",
         "timestamp": 1789655955.0,
         "total_ipv4_addresses_covered": 24290039
@@ -423,5 +418,10 @@
         "date": "2026-12-15T13:35:58",
         "timestamp": 1797341758.0,
         "total_ipv4_addresses_covered": 23845607
+    },
+    {
+        "date": "2026-12-16T06:54:18",
+        "timestamp": 1797404058.0,
+        "total_ipv4_addresses_covered": 23810137
     }
 ]
